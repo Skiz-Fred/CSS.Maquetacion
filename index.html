@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bosco Business</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+        * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Oswald", sans-serif;
+        }
+        nav {
+            background-color: midnightblue;
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 10px;
+            display: flex;
+            justify-content: space-around;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+
+        }
+        nav a:hover {
+            color: red;
+            font-weight: bold;
+            text-shadow: 3px 3px 3px rgb(255, 255, 255);
+        }
+        header {
+            background-image: url("./images/business.jpg");
+            background-size: cover;
+            height: 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .titular {
+            text-align: center;
+        }
+        #sec {
+            text-align: center;
+            padding: 20px;
+        }
+        #sec h2 {
+            color: purple;
+            font-size: 0.9em;
+        }
+        #sec img {
+            border-radius: 50%;
+        }
+        @media (max-width: 600px){
+            nav {
+                flex-direction: column;
+                height: auto;
+            }
+        }
+        #contenedor-quienes-somos {
+            display: flex;
+            border: 2px solid red;
+            justify-content: space-around;
+            padding: 10px;
+        }
+        #der img {
+            width: 400px;
+        }
+        .titulo{
+            color: brown;
+            text-align: center;
+            text-shadow: 4px 4px 4px black;
+        }
+        #obras {
+            padding:20px ;
+            background-color: antiquewhite;
+        }
+        #contenedor-obras{
+            border: 2px solid red;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .obra {
+            width: 30%;
+            border: 2px solid black;
+            text-align: center;
+        }
+        .obra img {
+            width: 90%;
+        }
+        footer {
+            background-color: grey;
+            color: white;
+            padding: 20px;
+            display: flex;
+            flex-wrap: wrap;
+        }
+        #caja-superior {
+            width: 100%;
+            text-align: center;
+            border-bottom: 2px solid white;
+            padding: 10px;
+        }
+        footer .caja-inferior {
+            width: 33%;
+            padding: 10px;
+            text-align: center;
+        }
+        footer a {
+            text-decoration: none;
+            color: aquamarine;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#">Quienes Somos</a>
+        <a href="#">Consultoria</a>
+        <a href="#">Diseño web</a>
+        <a href="#">Donde estamos</a>
+        <a href="#">Contacto</a>
+    </nav>
+    <header>
+        <div class="titular">
+            <h1>Bosco Business</h1>
+            <h2>Tu puerta al futuro</h2>
+        </div>
+    </header>
+    <section id="sec">
+        <h2 class="titulo">Lo dicen nuestros clientes</h2>
+        <img src="./images/chica.jpg" alt="">
+        <h4>Bosco Business</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis voluptas unde non autem quam saepe dolores quod dolor, libero placeat, at, labore culpa quis. Quidem enim perspiciatis libero. Cumque, odit?
+        Dignissimos minima sunt quo accusantium molestiae veritatis, non, maxime, cumque id dolorem eligendi. Ea, quaerat. Esse debitis vel tenetur voluptas repellat nulla illum a, maiores ipsam fuga, hic assumenda enim!</p>
+    </section>
+    <section id="quienes-somos">
+        <h1 class="titulo">
+            Quienes somos
+        </h1>
+        <div id="contenedor-quienes-somos">
+            <div id="izq">
+                <h1>Equipo muiltidisciplinar y Profesional</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt ullam voluptatem iure doloremque, rem id sequi quibusdam dicta, saepe quis labore veritatis quam. Minus placeat, minima dolor corporis eos voluptas!z</p>
+
+            </div>
+            <div id="der">
+                <img src="https://ma-arquitectos.com/Web/wp-content/uploads/2017/03/MA-Arquitectos-equipo.jpg" alt="">
+
+            </div>
+
+        </div>
+    </section>
+    <section id="obras">
+        <h1 class="titulo">
+            Obras
+        </h1>
+        <div id="contenedor-obras">
+            <div class="obra">
+                <img src="https://www.alvier.es/web/wp-content/uploads/2019/05/architecture-1836070_1280-1100x733.jpg" alt="">
+                <p>Sevilla</p>
+            </div>
+            <div class="obra">
+                <img src="https://www.alvier.es/web/wp-content/uploads/2019/05/architecture-1836070_1280-1100x733.jpg" alt="">
+                <p>Granada</p>
+            </div>
+            <div class="obra">
+                <img src="https://www.alvier.es/web/wp-content/uploads/2019/05/architecture-1836070_1280-1100x733.jpg" alt="">
+                <p>Madrid</p>
+            </div>
+            <div class="obra">
+                <img src="https://www.alvier.es/web/wp-content/uploads/2019/05/architecture-1836070_1280-1100x733.jpg" alt="">
+                <p>Barcelona</p>
+            </div>
+            <div class="obra">
+                <img src="https://www.alvier.es/web/wp-content/uploads/2019/05/architecture-1836070_1280-1100x733.jpg" alt="">
+                <p>Valencia</p>
+            </div>
+            <div class="obra">
+                <img src="https://www.alvier.es/web/wp-content/uploads/2019/05/architecture-1836070_1280-1100x733.jpg" alt="">
+                <p>Ciudad real</p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p id="caja-superior">Contacte con nosotros. trabajamos los 365 dias del año</p>
+        <div class="caja-inferior">
+            <h2>Enlaces</h2>
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+            <a href="#">Instagram</a>
+        </div>
+        <div class="caja-inferior">
+            <h2>Estamos en</h2>
+            <p>Avda. los institutos</p>
+            <p>13600 Alcázar de San Juan</p>
+        </div>
+        <div class="caja-inferior">
+            <h2>Email</h2>
+            <p>agora@gmail.com</p>
+        </div>
+    </footer>
+</body>
+</html>
